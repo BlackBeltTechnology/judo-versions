@@ -426,7 +426,7 @@
 									<serverId>judong-nexus-distribution</serverId>
 									<fromDir>${basedir}/target</fromDir>
 									<includes>*/**</includes>
-									<url>dav:https://nexus.judo.technology/repository/judong-version/</url>
+									<url>dav:https://nexus.judo.technology/repository/judo-versions/</url>
 									<toDir>${project.version}</toDir>
 								</configuration>
 							</execution>
