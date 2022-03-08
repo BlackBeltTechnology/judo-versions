@@ -148,7 +148,7 @@ jobs:
         run: |-
           ./mvnw -B -Dstyle.color=always \
           -Dtycho.mode=maven \
-          -Prelease-dummy,release-version \
+          -Prelease-dummy,release-versions \
           -DdeployOnly \
           -DskipTests=true \
           -DskipModules=true \
@@ -158,7 +158,7 @@ jobs:
         run: |-
           ./mvnw -B -Dstyle.color=always \
           -Dtycho.mode=maven \
-          -Prelease-dummy,release-version \
+          -Prelease-dummy,release-rulesets \
           -DdeployOnly \
           -DskipTests=true \
           -DskipModules=true \

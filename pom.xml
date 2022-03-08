@@ -409,7 +409,7 @@
         </profile>
 
 		<profile>
-			<id>release-version</id>
+			<id>release-versions</id>
 			<build>
 				<plugins>
 					<plugin>
@@ -437,7 +437,7 @@
 		</profile>
 
 		<profile>
-			<id>release-ruleset</id>
+			<id>release-rulesets</id>
 			<build>
 				<plugins>
 					<plugin>
@@ -454,7 +454,7 @@
 									<serverId>judong-nexus-distribution</serverId>
 									<fromDir>${basedir}/target/classes</fromDir>
 									<includes>version-ruleset-*.xml</includes>
-									<url>dav:https://nexus.judo.technology/repository/judong-versions/</url>
+									<url>dav:https://nexus.judo.technology/repository/judo-versions/</url>
 									<toDir>${project.version}</toDir>
 								</configuration>
 							</execution>
