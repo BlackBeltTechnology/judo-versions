@@ -4,3 +4,4 @@ This modul contain depends on all modules defined in https://github.com/BlackBel
 custom project to avoid the manual management of all dependencies.
 
 The version repository is released as an artifact to nexus repositry and files in public raw repository which can be accessed over a public site.
+
