@@ -454,8 +454,7 @@
 									<serverId>judong-nexus-distribution</serverId>
 									<fromDir>${basedir}/target/classes</fromDir>
 									<includes>version-ruleset-*.xml</includes>
-									<url>dav:https://nexus.judo.technology/repository/judo-versions/</url>
-									<toDir>${project.version}</toDir>
+									<url>dav:https://nexus.judo.technology/repository/judo-versions</url>
 								</configuration>
 							</execution>
 						</executions>
