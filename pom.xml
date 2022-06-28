@@ -118,6 +118,15 @@
         <structured-map-proxy-version>1.0.6.20220301_160543_e228df4d_develop</structured-map-proxy-version>
         <subethamail-karaf-features-version>1.0.0</subethamail-karaf-features-version>
         <tinybundles-karaf-features-version>1.0.0</tinybundles-karaf-features-version>
+        <judo-jsl-vscode-version></judo-jsl-vscode-version>
+        <judo-runtime-core-version></judo-runtime-core-version>
+        <judo-runtime-core-esm-itest-version></judo-runtime-core-esm-itest-version>
+        <judo-runtime-core-jsl-version></judo-runtime-core-jsl-version>
+        <judo-meta-expression-esm-version></judo-meta-expression-esm-version>
+        <judo-meta-expression-asm-version></judo-meta-expression-asm-version>
+        <judo-meta-expression-psm-version></judo-meta-expression-psm-version>
+        <java-embedded-compiler-version></java-embedded-compiler-version>
+        <judo-tatami-base-version></judo-tatami-base-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
