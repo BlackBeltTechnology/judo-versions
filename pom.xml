@@ -54,7 +54,6 @@
         <javax-karaf-features-version>1.0.2</javax-karaf-features-version>
         <jdbc-karaf-features-version>1.0.2</jdbc-karaf-features-version>
         <jetty-metrics-version>1.0.0.20220301_152725_62b91a57_develop</jetty-metrics-version>
-        <jooq-karaf-features-version>3.13.2.20220322_152857_cc0735de_develop</jooq-karaf-features-version>
         <judo-application-listener-version>1.0.0.20220629_130100_32983702_develop</judo-application-listener-version>
         <judo-dao-api-version>1.0.2.20220301_152834_cea2e81e_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.2.20220301_152852_a63b2efa_develop</judo-dispatcher-api-version>
@@ -67,7 +66,6 @@
         <judo-esm-archetype-version>1.0.0.20220629_130105_da188424_develop</judo-esm-archetype-version>
         <judo-esm-fullstack-project-archetype-version>1.0.0.20220629_200200_67717d29_develop</judo-esm-fullstack-project-archetype-version>
         <judo-esm-ui-preview-version>1.0.0.20220629_200200_779bcac9_develop</judo-esm-ui-preview-version>
-        <judo-framework-version>2.0.0.20220616_142338_b5c75a39_develop</judo-framework-version>
         <judo-genmodel-generator-version>1.0.1.20220618_225527_386d550e_develop</judo-genmodel-generator-version>
         <judo-jcl-ide-eclipse-version>1.1.0.20220629_163844_98a5fbb0_develop</judo-jcl-ide-eclipse-version>
         <judo-jql-ide-eclipse-version>1.1.0.20220629_163415_b4281642_develop</judo-jql-ide-eclipse-version>
