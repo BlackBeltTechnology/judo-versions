@@ -48,6 +48,7 @@
         <epsilon-maven-plugin-version>1.2.0</epsilon-maven-plugin-version>
         <epsilon-runtime-eclipse-version>1.4.0.20220629_124147_7f70e44e_develop</epsilon-runtime-eclipse-version>
         <epsilon-runtime-version>1.4.0.20220629_123622_4279f257_develop</epsilon-runtime-version>
+  		<judo-misc-p2-version>1.0.0.20220818_100207_fd4d40b0_feature_JNG_3938_AddCommonsTextP2</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20220326_002737_efc0629e_develop</flutter-maven-plugin-version>
         <google-karaf-features-version>1.0.7</google-karaf-features-version>
         <javassist-karaf-features-version>1.0.1</javassist-karaf-features-version>
