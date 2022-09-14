@@ -34,26 +34,15 @@
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
 
-        <antlr-karaf-features-version>1.0.1</antlr-karaf-features-version>
-        <apache-commons-karaf-features-version>1.0.6</apache-commons-karaf-features-version>
-        <apache-httpclient-karaf-features-version>1.0.0</apache-httpclient-karaf-features-version>
-        <apache-poi-karaf-features-version>1.0.4</apache-poi-karaf-features-version>
-        <bouncycastle-karaf-features-version>1.61.2</bouncycastle-karaf-features-version>
+        <karaf-features-version>2.0.0.20220914_195648_137a7afe_feature_JNG_3834_PrepareRelease</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20220301_152701_1df46756_develop</cxf-jaxrs-application-manager-version>
-        <eclipse-emf-karaf-features-version>1.0.1</eclipse-emf-karaf-features-version>
         <eclipse-emfatic-version>0.8.0.20191112_153041_a2de5f0_develop</eclipse-emfatic-version>
-        <eclipse-epsilon-karaf-features-version>1.0.6</eclipse-epsilon-karaf-features-version>
-        <eclipse-xtext-karaf-features-version>1.0.2</eclipse-xtext-karaf-features-version>
         <emf-genmodel-generator-version>1.0.2.20220618_225039_158d46f1_develop</emf-genmodel-generator-version>
         <epsilon-maven-plugin-version>1.2.0</epsilon-maven-plugin-version>
         <epsilon-runtime-eclipse-version>1.4.0.20220629_124147_7f70e44e_develop</epsilon-runtime-eclipse-version>
         <epsilon-runtime-version>1.4.0.20220629_123622_4279f257_develop</epsilon-runtime-version>
   		<judo-misc-p2-version>1.0.0.20220818_160129_dc1fee5d_develop</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20220326_002737_efc0629e_develop</flutter-maven-plugin-version>
-        <google-karaf-features-version>1.0.7</google-karaf-features-version>
-        <javassist-karaf-features-version>1.0.1</javassist-karaf-features-version>
-        <javax-karaf-features-version>1.0.2</javax-karaf-features-version>
-        <jdbc-karaf-features-version>1.0.2</jdbc-karaf-features-version>
         <jetty-metrics-version>1.0.0.20220301_152725_62b91a57_develop</jetty-metrics-version>
         <judo-application-listener-version>1.0.0.20220902_155841_d1f0188f_develop</judo-application-listener-version>
         <judo-dao-api-version>1.0.2.20220901_121014_d87d7719_develop</judo-dao-api-version>
@@ -101,7 +90,6 @@
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.3.20220301_153541_5a46e1fe_develop</mapper-version>
         <openapi-generator-cxf-jaxrs-client-osgi-ds-version>1.0.1</openapi-generator-cxf-jaxrs-client-osgi-ds-version>
-        <openapi-generator-karaf-features-version>1.0.1</openapi-generator-karaf-features-version>
         <osgi-asciidoc-converter-version>1.1.0.20220223_154704_01ea7bff_develop</osgi-asciidoc-converter-version>
         <osgi-configuration-mapper-version>1.0.1.20220328_111239_bdc5eb7a_develop</osgi-configuration-mapper-version>
         <osgi-email-version>1.0.0.20220902_061153_ab037023_develop</osgi-email-version>
@@ -112,11 +100,8 @@
         <osgi-utils-version>1.0.12.20220628_205152_6d1b9262_develop</osgi-utils-version>
         <osgi-validator-version>1.0.1</osgi-validator-version>
         <p2-swagger-version>1.0.2.20220223_094612_0b6dc333_develop</p2-swagger-version>
-        <sling-karaf-features-version>1.0.2</sling-karaf-features-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
         <structured-map-proxy-version>1.1.0.20220807_065738_525bb031_develop</structured-map-proxy-version>
-        <subethamail-karaf-features-version>1.0.0</subethamail-karaf-features-version>
-        <tinybundles-karaf-features-version>1.0.0</tinybundles-karaf-features-version>
         <judo-jsl-vscode-version>1.0.0.20220902_155507_444b58d7_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.0.20220908_233009_5fc63b55_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20220909_120901_e06d8e91_develop</judo-runtime-core-esm-itest-version>
