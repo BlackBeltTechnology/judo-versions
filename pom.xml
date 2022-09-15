@@ -34,13 +34,13 @@
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
 
-        <karaf-features-version>2.0.0.20220914_195648_137a7afe_feature_JNG_3834_PrepareRelease</karaf-features-version>
+        <karaf-features-version>2.0.0</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20220301_152701_1df46756_develop</cxf-jaxrs-application-manager-version>
         <eclipse-emfatic-version>0.8.0.20191112_153041_a2de5f0_develop</eclipse-emfatic-version>
         <emf-genmodel-generator-version>1.0.2.20220618_225039_158d46f1_develop</emf-genmodel-generator-version>
         <epsilon-maven-plugin-version>1.2.0</epsilon-maven-plugin-version>
         <epsilon-runtime-eclipse-version>1.4.0.20220629_124147_7f70e44e_develop</epsilon-runtime-eclipse-version>
-        <epsilon-runtime-version>1.4.0.20220629_123622_4279f257_develop</epsilon-runtime-version>
+        <epsilon-runtime-version>1.5.0</epsilon-runtime-version>
   		<judo-misc-p2-version>1.0.0.20220818_160129_dc1fee5d_develop</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20220326_002737_efc0629e_develop</flutter-maven-plugin-version>
         <jetty-metrics-version>1.0.0.20220301_152725_62b91a57_develop</jetty-metrics-version>
@@ -92,16 +92,16 @@
         <openapi-generator-cxf-jaxrs-client-osgi-ds-version>1.0.1</openapi-generator-cxf-jaxrs-client-osgi-ds-version>
         <osgi-asciidoc-converter-version>1.1.0.20220223_154704_01ea7bff_develop</osgi-asciidoc-converter-version>
         <osgi-configuration-mapper-version>1.0.1.20220328_111239_bdc5eb7a_develop</osgi-configuration-mapper-version>
-        <osgi-email-version>1.0.0.20220902_061153_ab037023_develop</osgi-email-version>
+        <osgi-email-version>1.5.0</osgi-email-version>
         <osgi-encryption-version>1.2.0_develop-75</osgi-encryption-version>
-        <osgi-filestore-version>1.2.1.20220902_155213_457f0f5e_develop</osgi-filestore-version>
+        <osgi-filestore-version>1.3.0</osgi-filestore-version>
         <osgi-i18n-version>1.0.1</osgi-i18n-version>
-        <osgi-liquibase-version>1.2.1.20220826_133041_8427057f_develop</osgi-liquibase-version>
-        <osgi-utils-version>1.0.12.20220628_205152_6d1b9262_develop</osgi-utils-version>
+        <osgi-liquibase-version>1.2.1</osgi-liquibase-version>
+        <osgi-utils-version>1.1.0</osgi-utils-version>
         <osgi-validator-version>1.0.1</osgi-validator-version>
         <p2-swagger-version>1.0.2.20220223_094612_0b6dc333_develop</p2-swagger-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
-        <structured-map-proxy-version>1.1.0.20220807_065738_525bb031_develop</structured-map-proxy-version>
+        <structured-map-proxy-version>1.1.0</structured-map-proxy-version>
         <judo-jsl-vscode-version>1.0.0.20220902_155507_444b58d7_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.0.20220908_233009_5fc63b55_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20220909_120901_e06d8e91_develop</judo-runtime-core-esm-itest-version>
