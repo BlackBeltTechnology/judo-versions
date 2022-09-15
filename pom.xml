@@ -92,7 +92,7 @@
         <openapi-generator-cxf-jaxrs-client-osgi-ds-version>1.0.1</openapi-generator-cxf-jaxrs-client-osgi-ds-version>
         <osgi-asciidoc-converter-version>1.1.0.20220223_154704_01ea7bff_develop</osgi-asciidoc-converter-version>
         <osgi-configuration-mapper-version>1.0.1.20220328_111239_bdc5eb7a_develop</osgi-configuration-mapper-version>
-        <osgi-email-version>1.5.0</osgi-email-version>
+        <osgi-email-version>1.0.0</osgi-email-version>
         <osgi-encryption-version>1.2.0_develop-75</osgi-encryption-version>
         <osgi-filestore-version>1.3.0</osgi-filestore-version>
         <osgi-i18n-version>1.0.1</osgi-i18n-version>
@@ -109,7 +109,7 @@
         <judo-meta-expression-esm-version>1.0.1.20220904_230732_569bf4e3_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.1.20220902_160206_1b992c7a_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.1.20220902_160214_8ddf6d2c_develop</judo-meta-expression-psm-version>
-        <java-embedded-compiler-version>1.0.0.20220628_233650_32ca0303_develop</java-embedded-compiler-version>
+        <java-embedded-compiler-version>1.0.0</java-embedded-compiler-version>
         <judo-tatami-base-version>1.1.0.20220902_160512_abf46895_develop</judo-tatami-base-version>
     </properties>
 
