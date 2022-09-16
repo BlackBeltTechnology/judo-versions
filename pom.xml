@@ -37,9 +37,9 @@
         <karaf-features-version>2.0.0</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20220301_152701_1df46756_develop</cxf-jaxrs-application-manager-version>
         <eclipse-emfatic-version>0.8.0.20191112_153041_a2de5f0_develop</eclipse-emfatic-version>
-        <emf-genmodel-generator-version>1.0.2.20220618_225039_158d46f1_develop</emf-genmodel-generator-version>
+        <emf-genmodel-generator-version>1.0.2.20220916_082646</emf-genmodel-generator-version>
         <epsilon-maven-plugin-version>1.2.0</epsilon-maven-plugin-version>
-        <epsilon-runtime-eclipse-version>1.4.0.20220629_124147_7f70e44e_develop</epsilon-runtime-eclipse-version>
+        <epsilon-runtime-eclipse-version>1.5.0.20220916_075622</epsilon-runtime-eclipse-version>
         <epsilon-runtime-version>1.5.0</epsilon-runtime-version>
   		<judo-misc-p2-version>1.0.0.20220818_160129_dc1fee5d_develop</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20220326_002737_efc0629e_develop</flutter-maven-plugin-version>
@@ -56,7 +56,7 @@
         <judo-esm-archetype-version>1.0.0.20220905_162022_3eb6f608_develop</judo-esm-archetype-version>
         <judo-esm-fullstack-project-archetype-version>1.0.0.20220909_122440_57e43dde_develop</judo-esm-fullstack-project-archetype-version>
         <judo-esm-ui-preview-version>1.0.0.20220909_122443_82ca3e82_develop</judo-esm-ui-preview-version>
-        <judo-genmodel-generator-version>1.0.1.20220618_225527_386d550e_develop</judo-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.0.1.20220916_103853</judo-genmodel-generator-version>
         <judo-jcl-ide-eclipse-version>1.1.0.20220904_231935_0d545c0b_develop</judo-jcl-ide-eclipse-version>
         <judo-jql-ide-eclipse-version>1.1.0.20220904_231500_1b234a6a_develop</judo-jql-ide-eclipse-version>
         <judo-maven-plugin-version>1.0.1.20220223_154642_0da87ae6_develop</judo-maven-plugin-version>
