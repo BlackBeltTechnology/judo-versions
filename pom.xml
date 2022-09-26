@@ -45,8 +45,8 @@
         <flutter-maven-plugin-version>1.0.2.20220326_002737_efc0629e_develop</flutter-maven-plugin-version>
         <jetty-metrics-version>1.0.0.20220301_152725_62b91a57_develop</jetty-metrics-version>
         <judo-application-listener-version>1.0.0.20220902_155841_d1f0188f_develop</judo-application-listener-version>
-        <judo-dao-api-version>1.0.2.20220901_121014_d87d7719_develop</judo-dao-api-version>
-        <judo-dispatcher-api-version>1.0.2.20220901_121018_b6e9cf92_develop</judo-dispatcher-api-version>
+        <judo-dao-api-version>1.0.2</judo-dao-api-version>
+        <judo-dispatcher-api-version>1.0.2</judo-dispatcher-api-version>
         <judo-documentation-version>1.0.20220909_121606_bb91f259_develop</judo-documentation-version>
         <judo-eclipse-development-version>1.0.0.20220909_122850_ae9f353a_develop</judo-eclipse-development-version>
         <judo-eclipse-zulu-jdk-version>11.0.16</judo-eclipse-zulu-jdk-version>
@@ -75,14 +75,14 @@
         <judo-meta-rdbms-version>1.0.0</judo-meta-rdbms-version>
         <judo-meta-script-version>1.0.1</judo-meta-script-version>
         <judo-meta-ui-version>1.0.0</judo-meta-ui-version>
-        <judo-operation-utils-version>1.1.0.20220902_155843_fae617e1_develop</judo-operation-utils-version>
+        <judo-operation-utils-version>1.1.0</judo-operation-utils-version>
         <judo-platform-version>2.0.1.20220909_121603_3e0858e8_develop</judo-platform-version>
         <judo-rdbms-schema-version>1.0.0.20220902_161033_3209394d_develop</judo-rdbms-schema-version>
         <judo-script-codegen-version>1.1.0.20220904_231930_aa98c608_develop</judo-script-codegen-version>
-        <judo-sdk-common-version>1.0.0.20220902_155840_4580d478_develop</judo-sdk-common-version>
+        <judo-sdk-common-version>1.0.0</judo-sdk-common-version>
         <judo-services-version>1.1.0.20220909_120859_7d1ef092_develop</judo-services-version>
         <judo-tatami-client-version>1.1.0.20220908_233313_6ef1c8ba_develop</judo-tatami-client-version>
-        <judo-tatami-core-version>1.1.0.20220901_121006_b2120b4c_develop</judo-tatami-core-version>
+        <judo-tatami-core-version>1.1.0</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20220909_121603_dba80bf4_develop</judo-tatami-p2-version>
         <judo-tatami-tests-version>1.0.0.20220909_122851_e624a2e6_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20220904_232141_d5747ad7_develop</judo-tatami-version>
@@ -346,7 +346,6 @@
                     <plugin>
                         <groupId>org.sonatype.plugins</groupId>
                         <artifactId>nexus-staging-maven-plugin</artifactId>
-                        <version>1.6.8</version>
                         <executions>
                             <execution>
                                 <id>judong-deploy</id>
@@ -383,18 +382,8 @@
             <build>
                 <plugins>
                     <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-deploy-plugin</artifactId>
-                        <version>2.8.2</version>
-                        <configuration>
-                            <skip>true</skip>
-                        </configuration>
-                    </plugin>
-
-                    <plugin>
                         <groupId>org.sonatype.plugins</groupId>
                         <artifactId>nexus-staging-maven-plugin</artifactId>
-                        <version>1.6.8</version>
                         <executions>
                             <execution>
                                 <id>ossrh-deploy</id>
