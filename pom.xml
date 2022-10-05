@@ -88,7 +88,7 @@
         <judo-tatami-version>1.1.0.20220927_101354_4888e389_feature_JNG_3834_PrepareRelease</judo-tatami-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
-        <mapper-version>1.0.3.20220301_153541_5a46e1fe_develop</mapper-version>
+        <mapper-version>1.0.3</mapper-version>
         <openapi-generator-cxf-jaxrs-client-osgi-ds-version>1.0.1</openapi-generator-cxf-jaxrs-client-osgi-ds-version>
         <osgi-asciidoc-converter-version>1.1.0.20220223_154704_01ea7bff_develop</osgi-asciidoc-converter-version>
         <osgi-configuration-mapper-version>1.0.1.20220328_111239_bdc5eb7a_develop</osgi-configuration-mapper-version>
