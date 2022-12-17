@@ -105,7 +105,7 @@
         <judo-jsl-vscode-version>1.0.4.20221213_040746_8769c364_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20221209_042130_d63f3a72_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20221213_042611_aa43381c_develop</judo-runtime-core-esm-itest-version>
-        <judo-runtime-core-jsl-version>1.0.3.20221213_040916_83979a51_develop</judo-runtime-core-jsl-version>
+        <judo-runtime-core-jsl-version>1.0.3.20221217_040854_5592dd1b_develop</judo-runtime-core-jsl-version>
         <judo-meta-expression-esm-version>1.0.2.20221213_040742_4e5ad682_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.5.20221206_165901_2b1896e0_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.5.20221209_041500_1792527d_develop</judo-meta-expression-psm-version>
