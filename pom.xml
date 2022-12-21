@@ -102,10 +102,10 @@
         <p2-swagger-version>1.0.4.20220922_010205_ad4c41cf_develop</p2-swagger-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
         <structured-map-proxy-version>1.2.0</structured-map-proxy-version>
-        <judo-jsl-vscode-version>1.0.4.20221213_040746_8769c364_develop</judo-jsl-vscode-version>
+        <judo-jsl-vscode-version>1.0.4.20221220_145117_8da470dc_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20221219_075555_4d36753d_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20221219_081302_a9a8b6f7_develop</judo-runtime-core-esm-itest-version>
-        <judo-runtime-core-jsl-version>1.0.3.20221219_080417_0cde44b9_develop</judo-runtime-core-jsl-version>
+        <judo-runtime-core-jsl-version>1.0.3.20221221_081800_faaa303e_develop</judo-runtime-core-jsl-version>
         <judo-meta-expression-esm-version>1.0.2.20221213_040742_4e5ad682_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.5.20221206_165901_2b1896e0_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.5.20221209_041500_1792527d_develop</judo-meta-expression-psm-version>
