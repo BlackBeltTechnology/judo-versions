@@ -52,8 +52,7 @@
         <judo-epp-architect-version>1.0.0.20230104_123014_3176a067_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.23.1</judo-epp-common-version>
         <judo-epp-designer-version>1.0.0.20230106_042555_faba4bf3_develop</judo-epp-designer-version>
-        <judo-esm-archetype-version>1.0.0.20230104_114325_83e77ef7_develop</judo-esm-archetype-version>
-        <judo-esm-fullstack-project-archetype-version>1.0.0.20230106_042134_c9f4789a_develop</judo-esm-fullstack-project-archetype-version>
+        <judo-esm-fullstack-project-template-version>1.0.0.20230106_042134_c9f4789a_develop</judo-esm-fullstack-project-template-version>
         <judo-esm-ui-preview-version>1.0.0.20230106_042216_32dd3a60_develop</judo-esm-ui-preview-version>
         <judo-genmodel-generator-version>1.1.1</judo-genmodel-generator-version>
         <judo-jcl-ide-eclipse-version>1.1.0.20230104_104246_b0becbe8_develop</judo-jcl-ide-eclipse-version>
@@ -114,7 +113,6 @@
         <judo-jsl-springboot-archetype-version>1.1.0.20230105_224631_aa0f3495_develop</judo-jsl-springboot-archetype-version>
         <judo-jsl-springboot-parent-version>1.1.0.20230105_224631_aa0f3495_develop</judo-jsl-springboot-parent-version>
         <judo-generator-commons-version>1.1.0.20230105_224631_aa0f3495_develop</judo-generator-commons-version>
-        <judo-psm-generator-version>1.1.0.20230105_224631_aa0f3495_develop</judo-psm-generator-version>
         <judo-psm-generator-sdk-core-version>1.1.0.20230105_224631_aa0f3495_develop</judo-psm-generator-sdk-core-version>
         <judo-jsl-springboot-starter-version>1.1.0.20230105_224631_aa0f3495_develop</judo-jsl-springboot-starter-version>
         <judo-requirement-report-version>1.1.0.20230105_224631_aa0f3495_develop</judo-requirement-report-version>
