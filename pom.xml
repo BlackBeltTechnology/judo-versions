@@ -116,6 +116,7 @@
         <judo-psm-generator-sdk-core-version>1.0.0.20230120_214643_d0dd97e2_develop</judo-psm-generator-sdk-core-version>
         <judo-jsl-springboot-starter-version>1.0.4.20230120_223237_398c0f86_develop</judo-jsl-springboot-starter-version>
         <judo-requirement-report-version>1.0.0.20230117_094835_78d7b9dc_develop</judo-requirement-report-version>
+        <judo-ui-flutter-template-version>1.0.0.20230124_014440_f02a03e3_feature_JNG_4391_MoveOldFlutterGenerator</judo-ui-flutter-template-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
