@@ -117,7 +117,7 @@
         <judo-jsl-springboot-starter-version>1.0.4.20230224_041906_5814cbaf_develop</judo-jsl-springboot-starter-version>
         <judo-requirement-report-version>1.0.0.20230117_094835_78d7b9dc_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230214_040838_fa0b654c_develop</judo-ui-flutter-template-version>
-        <judo-ui-typescript-rest-version>1.0.0.20230227_135344_7ab7117b_develop</judo-ui-typescript-rest-version>
+        <judo-ui-typescript-rest-template-version>1.0.0.20230227_135344_7ab7117b_develop</judo-ui-typescript-rest-template-version>
         <judo-ui-react-template-version>1.0.0.20230228_041236_66cf6bc8_develop</judo-ui-react-template-version>
     </properties>
 
