@@ -15,13 +15,13 @@ jobs:
         run: echo "$GITHUB_CONTEXT"
 
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v3
         with:
           fetch-depth: 2
 
       - name: Project context
         id: context
-        uses: zero88/gh-project-context@v1.1
+        uses: zero88/gh-project-context@v1.2
 
       - name: Print git references
         run: |-
