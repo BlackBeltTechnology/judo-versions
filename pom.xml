@@ -108,8 +108,8 @@
         <judo-meta-expression-asm-version>1.0.5.20230330_040723_bff0138a_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.5.20230330_040728_cd40400f_develop</judo-meta-expression-psm-version>
         <java-embedded-compiler-version>1.0.0</java-embedded-compiler-version>
-        <judo-tatami-base-version>1.1.6.20230330_225645_b60900b8_develop</judo-tatami-base-version><judo-runtime-core-esm-itest-version>1.1.0.20230105_224631_aa0f3495_develop</judo-runtime-core-esm-itest-version>
-        <judo-jsl-archetype-version>1.0.0.20230331_040727_49bdbff5_develop</judo-jsl-archetype-version>
+        <judo-tatami-base-version>1.1.6.20230330_225645_b60900b8_develop</judo-tatami-base-version>
+        <judo-runtime-core-esm-itest-version>1.1.0.20230105_224631_aa0f3495_develop</judo-runtime-core-esm-itest-version>
         <judo-jsl-springboot-archetype-version>1.0.6.20230331_040826_a9b6aaf4_develop</judo-jsl-springboot-archetype-version>
         <judo-jsl-springboot-parent-version>1.0.5.20230331_040749_c92ae40b_develop</judo-jsl-springboot-parent-version>
         <judo-generator-commons-version>1.0.0.20230228_150329_e38e1c45_develop</judo-generator-commons-version>
