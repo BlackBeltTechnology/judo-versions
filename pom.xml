@@ -36,7 +36,6 @@
 
         <karaf-features-version>2.0.1</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20230328_063031_abdbad80_develop</cxf-jaxrs-application-manager-version>
-        <eclipse-emfatic-version>0.8.0.20191112_153041_a2de5f0_develop</eclipse-emfatic-version>
         <emf-genmodel-generator-version>1.1.1.20230228_151530_7d8a8ba3_develop</emf-genmodel-generator-version>
         <epsilon-maven-plugin-version>1.2.0</epsilon-maven-plugin-version>
         <epsilon-runtime-eclipse-version>1.5.4.20230310_041023_a04c8e1f_develop</epsilon-runtime-eclipse-version>
