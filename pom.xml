@@ -80,7 +80,7 @@
         <judo-tatami-client-version>1.1.0.20230401_044011_c4f3fa78_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20230313_135716_09605f6a_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20230401_045502_e6318f29_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20230402_040908_2af2c98a_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20230405_040741_0f9e66c8_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20230401_042804_fd5aa480_develop</judo-tatami-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
@@ -116,7 +116,7 @@
         <judo-requirement-report-version>1.0.0.20230309_124649_40174e0b_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230318_040730_04286b3a_develop</judo-ui-flutter-template-version>
         <judo-ui-typescript-rest-template-version>1.0.0.20230331_164333_67b90d98_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20230331_164432_962fa23e_develop</judo-ui-react-template-version>
+        <judo-ui-react-template-version>1.0.0.20230404_153319_766edaf8_develop</judo-ui-react-template-version>
         <judo-spring-maven-plugin-version>1.0.0.20230404_042227_ca278e2e_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20230111_104826_55e4f694_develop</judo-jsl-tmbundle-version>
     </properties>
