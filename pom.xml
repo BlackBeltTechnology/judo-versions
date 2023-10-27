@@ -57,7 +57,7 @@
         <judo-jql-ide-eclipse-version>1.1.0.20231010_091715_205cc9d8_develop</judo-jql-ide-eclipse-version>
         <judo-maven-plugin-version>1.0.1.20230914_115824_f2fef176_develop</judo-maven-plugin-version>
         <judo-meta-asm-version>1.1.4.20230923_041100_b3f7550c_develop</judo-meta-asm-version>
-        <judo-meta-esm-version>1.2.0.20231010_091136_f6914164_develop</judo-meta-esm-version>
+        <judo-meta-esm-version>1.2.0.20231027_132256_a0c9b877_develop</judo-meta-esm-version>
         <judo-meta-expression-version>1.0.5.20230924_204811_9c6b2d5b_develop</judo-meta-expression-version>
         <judo-meta-jcl-version>1.0.2.20230924_204808_6ee0d652_develop</judo-meta-jcl-version>
         <judo-meta-jql-version>1.0.4.20230924_204540_ee265bff_develop</judo-meta-jql-version>
