@@ -50,7 +50,7 @@
         <judo-epp-common-version>4.29.0.20230922_122205_4ad6b77f_develop</judo-epp-common-version>
         <judo-epp-designer-version>1.0.0.20231010_092318_4ef79c0e_develop</judo-epp-designer-version>
         <judo-epp-report-version>1.0.0.20230923_041209_79b9870d_develop</judo-epp-report-version>
-        <judo-esm-fullstack-project-template-version>1.0.0.20231012_005724_7cd8ab7d_develop</judo-esm-fullstack-project-template-version>
+        <judo-esm-fullstack-project-template-version>1.0.0.20231027_121211_b85fd2e3_develop</judo-esm-fullstack-project-template-version>
         <judo-esm-ui-preview-version>1.0.0.20231010_091849_5866c37b_develop</judo-esm-ui-preview-version>
         <judo-genmodel-generator-version>1.1.2.20230912_040620_52c20fcb_develop</judo-genmodel-generator-version>
         <judo-jcl-ide-eclipse-version>1.1.0.20231010_092112_15d1cfe3_develop</judo-jcl-ide-eclipse-version>
