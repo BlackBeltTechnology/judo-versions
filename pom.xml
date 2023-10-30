@@ -121,7 +121,7 @@
         <judo-jsl-tmbundle-version>1.0.0.20230816_144910_bc235fc6_develop</judo-jsl-tmbundle-version>
         <judo-psm-generator-report-version>1.0.0.20231010_041325_8d09c6ed_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
-        <judo-psm-generator-jaxrs-version>1.0.0.20231027_130222_952b07e0_develop</judo-psm-generator-jaxrs-version>
+        <judo-psm-generator-jaxrs-version>1.0.0.20231030_040620_bb37f650_develop</judo-psm-generator-jaxrs-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
