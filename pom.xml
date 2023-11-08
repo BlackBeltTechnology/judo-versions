@@ -80,7 +80,7 @@
         <judo-tatami-client-version>1.1.0.20231107_042152_6390aea2_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20231107_041032_332be90a_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20231107_042406_cfb3a09b_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20231108_040629_4ab39fc1_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20231108_090233_14ebe598_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20231107_043518_a4e50936_develop</judo-tatami-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
@@ -116,10 +116,10 @@
         <judo-requirement-report-version>1.0.0.20230826_231644_c0933832_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
         <judo-ui-typescript-rest-template-version>1.0.0.20231107_042119_61691271_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20231010_040915_2868eda4_develop</judo-ui-react-template-version>
+        <judo-ui-react-template-version>1.0.0.20231108_085119_222aaa33_develop</judo-ui-react-template-version>
         <judo-spring-maven-plugin-version>1.0.0.20231107_043704_557ac3ae_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20230816_144910_bc235fc6_develop</judo-jsl-tmbundle-version>
-        <judo-psm-generator-report-version>1.0.0.20231010_041325_8d09c6ed_develop</judo-psm-generator-report-version>
+        <judo-psm-generator-report-version>1.0.0.20231108_075316_c95bf4af_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20231107_042220_408f5456_develop</judo-psm-generator-jaxrs-version>
     </properties>
