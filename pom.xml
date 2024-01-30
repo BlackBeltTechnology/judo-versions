@@ -42,18 +42,18 @@
         <epsilon-runtime-version>1.5.1.20230914_115155_8ab2f00c_develop</epsilon-runtime-version>
   		<judo-misc-p2-version>1.0.0</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20230906_120858_2beae57f_develop</flutter-maven-plugin-version>
-        <judo-dao-api-version>1.0.4.20240116_081641_d19eb198_develop</judo-dao-api-version>
+        <judo-dao-api-version>1.0.4.20240129_105710_5ca64071_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20230826_230134_1ce94d88_develop</judo-dispatcher-api-version>
-        <judo-documentation-version>1.0.0.20240128_001608_4a47be12_develop</judo-documentation-version>
-        <judo-eclipse-development-version>1.0.0.20240128_000848_32682005_develop</judo-eclipse-development-version>
+        <judo-documentation-version>1.0.0.20240130_042718_5517bf36_develop</judo-documentation-version>
+        <judo-eclipse-development-version>1.0.0.20240130_042206_a8ed1c7e_develop</judo-eclipse-development-version>
         <judo-epp-architect-version>1.0.0.20231107_041332_bf1b1a9d_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.29.0.20230922_122205_4ad6b77f_develop</judo-epp-common-version>
-        <judo-epp-designer-version>1.0.0.20240128_000834_95d8648c_develop</judo-epp-designer-version>
+        <judo-epp-designer-version>1.0.0.20240130_042203_c36619d0_develop</judo-epp-designer-version>
         <judo-epp-report-version>1.0.0.20230923_041209_79b9870d_develop</judo-epp-report-version>
-        <judo-esm-fullstack-project-template-version>1.0.0.20240128_001607_0a417d2b_develop</judo-esm-fullstack-project-template-version>
-        <judo-esm-ui-preview-version>1.0.0.20240128_000052_c4440a4c_develop</judo-esm-ui-preview-version>
+        <judo-esm-fullstack-project-template-version>1.0.0.20240130_042657_a5abd3ba_develop</judo-esm-fullstack-project-template-version>
+        <judo-esm-ui-preview-version>1.0.0.20240130_041747_7213f38c_develop</judo-esm-ui-preview-version>
         <judo-genmodel-generator-version>1.1.2.20231107_041037_4b4570ca_develop</judo-genmodel-generator-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20240128_000649_201328e2_develop</judo-jcl-ide-eclipse-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20240130_041723_7902e008_develop</judo-jcl-ide-eclipse-version>
         <judo-jql-ide-eclipse-version>1.1.0.20240126_095031_19d6ff9b_develop</judo-jql-ide-eclipse-version>
         <judo-maven-plugin-version>1.0.1.20230914_115824_f2fef176_develop</judo-maven-plugin-version>
         <judo-meta-asm-version>1.1.4.20240127_234320_51195e3c_develop</judo-meta-asm-version>
@@ -69,19 +69,19 @@
         <judo-meta-psm-version>1.3.0.20240127_122224_4f1de775_develop</judo-meta-psm-version>
         <judo-meta-query-version>1.0.3.20231107_041232_1d98b546_develop</judo-meta-query-version>
         <judo-meta-rdbms-version>1.0.2.20231107_041230_4167c814_develop</judo-meta-rdbms-version>
-        <judo-meta-script-version>1.0.2.20240128_000249_72051a19_develop</judo-meta-script-version>
-        <judo-meta-ui-version>1.1.0.20240125_185516_95f13be8_develop</judo-meta-ui-version>
-        <judo-operation-utils-version>1.1.3.20240128_000043_9731657f_develop</judo-operation-utils-version>
-        <judo-platform-version>2.0.1.20240128_002343_404b1496_develop</judo-platform-version>
-        <judo-rdbms-schema-version>1.0.0.20240128_000524_f95a38b7_develop</judo-rdbms-schema-version>
-        <judo-script-codegen-version>1.1.0.20240128_000653_69b68352_develop</judo-script-codegen-version>
-        <judo-sdk-common-version>1.0.4.20240128_000048_81803d20_develop</judo-sdk-common-version>
-        <judo-services-version>1.1.0.20240128_001607_1e876bec_develop</judo-services-version>
-        <judo-tatami-client-version>1.1.0.20240126_094805_50747754_develop</judo-tatami-client-version>
+        <judo-meta-script-version>1.0.2.20240130_041244_b9deb4e8_develop</judo-meta-script-version>
+        <judo-meta-ui-version>1.1.0.20240129_105729_b9325619_develop</judo-meta-ui-version>
+        <judo-operation-utils-version>1.1.3.20240130_041245_306ef2b4_develop</judo-operation-utils-version>
+        <judo-platform-version>2.0.1.20240130_043607_0e636580_develop</judo-platform-version>
+        <judo-rdbms-schema-version>1.0.0.20240130_041641_a50e29f3_develop</judo-rdbms-schema-version>
+        <judo-script-codegen-version>1.1.0.20240130_041746_048f6a91_develop</judo-script-codegen-version>
+        <judo-sdk-common-version>1.0.4.20240130_041248_8c712568_develop</judo-sdk-common-version>
+        <judo-services-version>1.1.0.20240130_042707_cd352698_develop</judo-services-version>
+        <judo-tatami-client-version>1.1.0.20240130_041256_2bf00772_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20231107_041032_332be90a_develop</judo-tatami-core-version>
-        <judo-tatami-p2-version>1.0.0.20240126_095126_6db7a911_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20240128_004417_54f68283_develop</judo-tatami-tests-version>
-        <judo-tatami-version>1.1.0.20240128_000846_b22fd673_develop</judo-tatami-version>
+        <judo-tatami-p2-version>1.0.0.20240130_041613_f14e1790_develop</judo-tatami-p2-version>
+        <judo-tatami-tests-version>1.0.0.20240130_045606_19abb76b_develop</judo-tatami-tests-version>
+        <judo-tatami-version>1.1.0.20240130_042004_8b4a89ce_develop</judo-tatami-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20230826_230852_5723dcb6_develop</mapper-version>
@@ -99,29 +99,29 @@
         <solr-osgi-version>1.0.2</solr-osgi-version>
         <structured-map-proxy-version>2.0.0.20231122_182717_c1fe065e_develop</structured-map-proxy-version>
         <judo-jsl-vscode-version>1.0.4.20240126_094752_f2fc795d_develop</judo-jsl-vscode-version>
-        <judo-runtime-core-version>1.0.6.20240128_000522_6b750781_develop</judo-runtime-core-version>
-        <judo-runtime-core-esm-itest-version>1.0.0.20240128_001605_1fd86d24_develop</judo-runtime-core-esm-itest-version>
-        <judo-runtime-core-jsl-version>1.0.3.20240128_001133_d5b799fd_develop</judo-runtime-core-jsl-version>
+        <judo-runtime-core-version>1.0.6.20240130_041634_76387392_develop</judo-runtime-core-version>
+        <judo-runtime-core-esm-itest-version>1.0.0.20240130_042700_aebb6065_develop</judo-runtime-core-esm-itest-version>
+        <judo-runtime-core-jsl-version>1.0.3.20240130_042305_f458ffb0_develop</judo-runtime-core-jsl-version>
         <judo-meta-expression-esm-version>1.0.2.20240126_094750_4e98d02a_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.5.20240128_000046_dac177bf_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.5.20240127_122945_36381411_develop</judo-meta-expression-psm-version>
         <java-embedded-compiler-version>1.1.0.20230914_114958_72d2baad_develop</java-embedded-compiler-version>
-        <judo-tatami-base-version>1.1.6.20240128_000247_9cfcfbea_develop</judo-tatami-base-version>
+        <judo-tatami-base-version>1.1.6.20240130_041358_2039846b_develop</judo-tatami-base-version>
         <judo-runtime-core-esm-itest-version>1.1.0.20230105_224631_aa0f3495_develop</judo-runtime-core-esm-itest-version>
-        <judo-jsl-springboot-archetype-version>1.0.6.20240128_001332_c0a028e6_develop</judo-jsl-springboot-archetype-version>
-        <judo-jsl-springboot-parent-version>1.0.5.20240128_001136_d1380293_develop</judo-jsl-springboot-parent-version>
+        <judo-jsl-springboot-archetype-version>1.0.6.20240130_042421_0a3c9605_develop</judo-jsl-springboot-archetype-version>
+        <judo-jsl-springboot-parent-version>1.0.5.20240130_042317_4f08c72a_develop</judo-jsl-springboot-parent-version>
         <judo-generator-commons-version>1.0.0.20231009_184136_321053b3_develop</judo-generator-commons-version>
-        <judo-psm-generator-sdk-core-version>1.0.0.20240128_000123_223afc3a_develop</judo-psm-generator-sdk-core-version>
-        <judo-jsl-springboot-starter-version>1.0.4.20240128_000908_fe1f5be0_develop</judo-jsl-springboot-starter-version>
+        <judo-psm-generator-sdk-core-version>1.0.0.20240130_041329_a962eb78_develop</judo-psm-generator-sdk-core-version>
+        <judo-jsl-springboot-starter-version>1.0.4.20240130_041932_25d7d099_develop</judo-jsl-springboot-starter-version>
         <judo-requirement-report-version>1.0.0.20230826_231644_c0933832_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
-        <judo-ui-typescript-rest-template-version>1.0.0.20240126_040538_f37c2290_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20240126_220647_2a4aa9fb_develop</judo-ui-react-template-version>
-        <judo-spring-maven-plugin-version>1.0.0.20240128_001132_76fcb133_develop</judo-spring-maven-plugin-version>
+        <judo-ui-typescript-rest-template-version>1.0.0.20240130_041239_132002c6_develop</judo-ui-typescript-rest-template-version>
+        <judo-ui-react-template-version>1.0.0.20240129_153908_3c3e8a07_develop</judo-ui-react-template-version>
+        <judo-spring-maven-plugin-version>1.0.0.20240130_042257_8ac5d8ee_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20230816_144910_bc235fc6_develop</judo-jsl-tmbundle-version>
-        <judo-psm-generator-report-version>1.0.0.20240128_000340_77b65459_develop</judo-psm-generator-report-version>
+        <judo-psm-generator-report-version>1.0.0.20240130_041556_5d04df89_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
-        <judo-psm-generator-jaxrs-version>1.0.0.20240128_000129_53514210_develop</judo-psm-generator-jaxrs-version>
+        <judo-psm-generator-jaxrs-version>1.0.0.20240130_041338_3b7fb460_develop</judo-psm-generator-jaxrs-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
