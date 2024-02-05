@@ -122,6 +122,7 @@
         <judo-psm-generator-report-version>1.0.0.20240130_041556_5d04df89_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20240130_041338_3b7fb460_develop</judo-psm-generator-jaxrs-version>
+        <judo-ui-e2e-template-version>1.0.0.20240205_095517_38dcec89_develop</judo-ui-e2e-template-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
