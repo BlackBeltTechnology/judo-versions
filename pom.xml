@@ -124,6 +124,7 @@
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20240314_090831_8076e3c1_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20240314_040545_03c2afe3_develop</judo-ui-e2e-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20240318_181919_f6bb8b0e_develop</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
