@@ -98,7 +98,6 @@
         <osgi-validator-version>1.0.1</osgi-validator-version>
         <swagger-p2-version>1.0.4.20230913_065313_f6f1485f_develop</swagger-p2-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
-        <structured-map-proxy-version>2.0.0.20240314_085447_62d6e6d2_develop</structured-map-proxy-version>
         <judo-jsl-vscode-version>1.0.4.20240319_041234_ad0b3537_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20240322_164316_f8660f38_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20240324_040622_58754e74_develop</judo-runtime-core-esm-itest-version>
