@@ -33,7 +33,6 @@
 
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
-
         <karaf-features-version>2.0.2.20230914_091647_cbb59ce0_develop</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20230914_110111_1c9ad225_develop</cxf-jaxrs-application-manager-version>
         <emf-genmodel-generator-version>1.1.1.20231106_151954_7fd1b3f5_develop</emf-genmodel-generator-version>
@@ -98,7 +97,6 @@
         <osgi-validator-version>1.0.1</osgi-validator-version>
         <swagger-p2-version>1.0.4.20230913_065313_f6f1485f_develop</swagger-p2-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
-        <structured-map-proxy-version>2.0.0.20240314_085447_62d6e6d2_develop</structured-map-proxy-version>
         <judo-jsl-vscode-version>1.0.4.20240403_041500_5a01698e_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20240322_164316_f8660f38_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20240324_040622_58754e74_develop</judo-runtime-core-esm-itest-version>
