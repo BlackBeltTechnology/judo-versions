@@ -80,7 +80,7 @@
         <judo-tatami-client-version>1.1.0.20240410_092606_b8e45c32_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20240410_091550_047da654_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20240410_092828_91b49d24_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20240410_144628_8cd8e0e6_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20240411_040719_bcd580f7_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20240410_093323_912a4339_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20240410_093631_a5594334_develop</judo-tatami-jsl-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
@@ -121,7 +121,7 @@
         <judo-psm-generator-report-version>1.0.0.20240410_093013_ae03010b_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20231027_121339_45b7ebd2_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20240410_092628_38188606_develop</judo-psm-generator-jaxrs-version>
-        <judo-ui-e2e-template-version>1.0.0.20240410_144507_226ca388_develop</judo-ui-e2e-template-version>
+        <judo-ui-e2e-template-version>1.0.0.20240411_040549_3efe8a66_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20240410_094018_10aefb87_develop</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
