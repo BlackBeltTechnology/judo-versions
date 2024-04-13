@@ -76,7 +76,6 @@
         <judo-rdbms-schema-version>1.0.0.20240412_042040_e9639998_develop</judo-rdbms-schema-version>
         <judo-script-codegen-version>1.1.0.20240410_093135_15539de8_develop</judo-script-codegen-version>
         <judo-sdk-common-version>1.0.4.20240412_041425_6cb3ae27_develop</judo-sdk-common-version>
-        <judo-services-version>1.1.0.20240412_042731_86cc5d70_develop</judo-services-version>
         <judo-tatami-client-version>1.1.0.20240410_092606_b8e45c32_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20240410_091550_047da654_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20240410_092828_91b49d24_develop</judo-tatami-p2-version>
