@@ -79,7 +79,7 @@
         <judo-tatami-client-version>1.1.0.20240501_041427_4ff45d0c_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20240414_042056_ec303c5b_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20240501_041812_7fc2c361_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20240503_041630_0a29eae0_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20240508_041436_576061e4_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20240501_042612_05aeda7b_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20240501_041426_219fe561_develop</judo-tatami-jsl-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
@@ -114,13 +114,13 @@
         <judo-requirement-report-version>1.0.0.20230826_231644_c0933832_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
         <judo-ui-typescript-rest-template-version>1.0.0.20240501_041431_4643b2ef_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20240502_123626_03df0403_develop</judo-ui-react-template-version>
+        <judo-ui-react-template-version>1.0.0.20240507_133211_2be6c159_develop</judo-ui-react-template-version>
         <judo-spring-maven-plugin-version>1.0.0.20240501_042303_ac875590_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20230816_144910_bc235fc6_develop</judo-jsl-tmbundle-version>
         <judo-psm-generator-report-version>1.0.0.20240414_043600_55b0371c_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20240422_090346_6f211573_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20240419_085856_3c025d00_develop</judo-psm-generator-jaxrs-version>
-        <judo-ui-e2e-template-version>1.0.0.20240503_041449_2d3239de_develop</judo-ui-e2e-template-version>
+        <judo-ui-e2e-template-version>1.0.0.20240508_041300_e6021afb_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20240501_042253_84fae764_develop</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
