@@ -79,7 +79,7 @@
         <judo-tatami-client-version>1.1.0.20240523_040558_64ce29dc_develop</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20240414_042056_ec303c5b_develop</judo-tatami-core-version>
         <judo-tatami-p2-version>1.0.0.20240523_040828_c5d03529_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20240523_044314_8f1baefc_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20240524_095118_b5697496_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20240523_041443_19286823_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20240522_041331_fef0264e_develop</judo-tatami-jsl-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
