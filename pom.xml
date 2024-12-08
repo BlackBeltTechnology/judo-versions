@@ -97,7 +97,7 @@
         <solr-osgi-version>1.0.2</solr-osgi-version>
         <judo-jsl-vscode-version>1.0.4.20241127_235000_53b837ea_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20241202_043247_f6dbcde6_develop</judo-runtime-core-version>
-        <judo-runtime-core-esm-itest-version>1.0.0.20241206_043411_460aa53e_develop</judo-runtime-core-esm-itest-version>
+        <judo-runtime-core-esm-itest-version>1.0.0.20241206_112406_ca727c13_develop</judo-runtime-core-esm-itest-version>
         <judo-runtime-core-jsl-version>1.0.3.20241206_041931_1bd75a85_develop</judo-runtime-core-jsl-version>
         <judo-meta-expression-esm-version>1.0.2.20241206_041438_e58780a3_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.5.20241202_042730_8890f21c_develop</judo-meta-expression-asm-version>
@@ -112,13 +112,13 @@
         <judo-requirement-report-version>1.0.0.20241127_151629_0f921381_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
         <judo-ui-typescript-rest-template-version>1.0.0.20241206_041433_6cc4efd7_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20241206_041450_2129877c_develop</judo-ui-react-template-version>
+        <judo-ui-react-template-version>1.0.0.20241206_221856_17ef3da6_develop</judo-ui-react-template-version>
         <judo-spring-maven-plugin-version>1.0.0.20241206_041923_01231c51_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20230816_144910_bc235fc6_develop</judo-jsl-tmbundle-version>
         <judo-psm-generator-report-version>1.0.0.20241202_042821_23737875_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20241127_151701_eca331a9_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20241202_042518_407cc9ac_develop</judo-psm-generator-jaxrs-version>
-        <judo-ui-e2e-template-version>1.0.0.20241206_042108_04819aa2_develop</judo-ui-e2e-template-version>
+        <judo-ui-e2e-template-version>1.0.0.20241207_040650_713e2c07_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20241206_041928_d9ad68cb_develop</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
