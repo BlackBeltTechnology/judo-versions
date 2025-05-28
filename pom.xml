@@ -34,12 +34,12 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
 
-        <karaf-features-version>2.0.2.20241127_150036_5c40ade0_develop</karaf-features-version>
+        <karaf-features-version>2.0.2-SNAPSHOT</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20241127_150022_cee8b541_develop</cxf-jaxrs-application-manager-version>
         <emf-genmodel-generator-version>1.1.1.20241127_145607_0fc2fbf1_develop</emf-genmodel-generator-version>
         <epsilon-maven-plugin-version>1.2.1.20250221_041427_f4203fa5_develop</epsilon-maven-plugin-version>
-        <epsilon-runtime-eclipse-version>1.5.4.20250221_041403_bc62954e_develop</epsilon-runtime-eclipse-version>
-        <epsilon-runtime-version>1.5.1.20250220_144839_7dae83fe_develop</epsilon-runtime-version>
+        <epsilon-runtime-version>2.8.0-SNAPSHOT</epsilon-runtime-version>
+        <epsilon-runtime-eclipse-version>2.8.0-SNAPSHOT</epsilon-runtime-eclipse-version>
   		<judo-misc-p2-version>1.0.0</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20241127_151452_3a8c6855_develop</flutter-maven-plugin-version>
         <judo-dao-api-version>1.0.4.20250521_140838_63edcd65_develop</judo-dao-api-version>
@@ -47,7 +47,7 @@
         <judo-documentation-version>1.0.0.20250529_041828_6163419c_develop</judo-documentation-version>
         <judo-eclipse-development-version>1.0.0.20250510_040709_edd6c92b_develop</judo-eclipse-development-version>
         <judo-epp-architect-version>1.0.0.20250221_042103_d835f993_develop</judo-epp-architect-version>
-        <judo-epp-common-version>4.33.0.20241127_230009_11b7d34a_develop</judo-epp-common-version>
+        <judo-epp-common-version>4.35.0-SNAPSHOT</judo-epp-common-version>
         <judo-epp-designer-version>1.0.0.20250430_042212_f3625939_develop</judo-epp-designer-version>
         <judo-esm-fullstack-project-template-version>1.0.0.20250522_043002_21dc2347_develop</judo-esm-fullstack-project-template-version>
         <judo-genmodel-generator-version>1.1.2.20241127_155311_6c4ed3a9_develop</judo-genmodel-generator-version>
