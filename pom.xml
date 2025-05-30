@@ -44,7 +44,7 @@
         <flutter-maven-plugin-version>1.0.2.20241127_151452_3a8c6855_develop</flutter-maven-plugin-version>
         <judo-dao-api-version>1.0.4.20250521_140838_63edcd65_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20241127_150146_84f2988d_develop</judo-dispatcher-api-version>
-        <judo-documentation-version>1.0.0.20250522_043327_a490e633_develop</judo-documentation-version>
+        <judo-documentation-version>1.0.0.20250529_041828_6163419c_develop</judo-documentation-version>
         <judo-eclipse-development-version>1.0.0.20250510_040709_edd6c92b_develop</judo-eclipse-development-version>
         <judo-epp-architect-version>1.0.0.20250221_042103_d835f993_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.33.0.20241127_230009_11b7d34a_develop</judo-epp-common-version>
@@ -79,7 +79,7 @@
         <judo-tatami-p2-version>1.0.0.20250430_041932_e49b0895_develop</judo-tatami-p2-version>
         <judo-tatami-tests-version>1.0.0.20250521_141103_56a8ff4b_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20250522_042205_7373600e_develop</judo-tatami-version>
-        <judo-tatami-jsl-version>1.1.4.20250522_042813_94b77464_develop</judo-tatami-jsl-version>
+        <judo-tatami-jsl-version>1.1.4.20250528_124116_e5106d6d_develop</judo-tatami-jsl-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20250222_004041_d68cebb5_develop</mapper-version>
@@ -98,14 +98,14 @@
         <judo-jsl-vscode-version>1.0.4.20250313_040727_7e681b44_develop</judo-jsl-vscode-version>
         <judo-runtime-core-version>1.0.6.20250522_042215_b0a1256c_develop</judo-runtime-core-version>
         <judo-runtime-core-esm-itest-version>1.0.0.20250522_043001_9222c0a6_develop</judo-runtime-core-esm-itest-version>
-        <judo-runtime-core-jsl-version>1.0.3.20250527_112209_4695050a_develop</judo-runtime-core-jsl-version>
+        <judo-runtime-core-jsl-version>1.0.3.20250529_041822_1edd1ac4_develop</judo-runtime-core-jsl-version>
         <judo-meta-expression-esm-version>1.0.2.20250426_041413_d0c07039_develop</judo-meta-expression-esm-version>
         <judo-meta-expression-asm-version>1.0.5.20250225_041316_163ba3b5_develop</judo-meta-expression-asm-version>
         <judo-meta-expression-psm-version>1.0.5.20250319_115945_ad3e6d9b_develop</judo-meta-expression-psm-version>
         <java-embedded-compiler-version>1.1.0.20241127_155258_d7d48758_develop</java-embedded-compiler-version>
         <judo-tatami-base-version>1.1.6.20250522_041901_3e0e2992_develop</judo-tatami-base-version>
-        <judo-jsl-springboot-archetype-version>1.0.6.20250522_043658_99c32991_develop</judo-jsl-springboot-archetype-version>
-        <judo-jsl-springboot-parent-version>1.0.5.20250522_043329_c62eb1b5_develop</judo-jsl-springboot-parent-version>
+        <judo-jsl-springboot-archetype-version>1.0.6.20250530_041700_f0999ef4_develop</judo-jsl-springboot-archetype-version>
+        <judo-jsl-springboot-parent-version>1.0.5.20250529_041829_b1e1218a_develop</judo-jsl-springboot-parent-version>
         <judo-generator-commons-version>1.0.0.20241127_150150_30b65e30_develop</judo-generator-commons-version>
         <judo-psm-generator-sdk-core-version>1.0.0.20250522_041812_318b3915_develop</judo-psm-generator-sdk-core-version>
         <judo-jsl-springboot-starter-version>1.0.4.20250522_042815_65608084_develop</judo-jsl-springboot-starter-version>
@@ -119,7 +119,7 @@
         <judo-version-updater-maven-plugin-version>1.0.0.20241127_151701_eca331a9_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20250522_041759_9cbf21cf_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20250516_040902_515ebdc0_develop</judo-ui-e2e-template-version>
-        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20250522_043258_da7d74b0_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20250529_041832_85bbcad4_develop</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
