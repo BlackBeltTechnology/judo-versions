@@ -34,92 +34,91 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
 
-        <karaf-features-version>2.0.2.20250806_004748_d0c312c1_develop</karaf-features-version>
+        <karaf-features-version>2.0.2.20250818_010007_6dbbe9be_feature_JNG_6322_Minimiize_Karaf_Size</karaf-features-version>
         <cxf-jaxrs-application-manager-version>0.7.1.20250605_192721_8a952c0e_develop</cxf-jaxrs-application-manager-version>
         <emf-genmodel-generator-version>1.1.1.20250605_190907_e367833f_develop</emf-genmodel-generator-version>
-        <epsilon-maven-plugin-version>1.2.1.20250806_043651_42ad89f2_develop</epsilon-maven-plugin-version>
-        <epsilon-runtime-eclipse-version>2.8.0.20250806_043652_4b0c33fe_develop</epsilon-runtime-eclipse-version>
-        <epsilon-runtime-version>2.8.0.20250806_043203_dd165e06_develop</epsilon-runtime-version>
+        <epsilon-maven-plugin-version>1.2.1.20250818_020957_04884a7f_feature_JNG_6322_Minimiize_Karaf_Size</epsilon-maven-plugin-version>
+        <epsilon-runtime-eclipse-version>2.8.0.20250818_020949_2418d14d_feature_JNG_6322_Minimiize_Karaf_Size</epsilon-runtime-eclipse-version>
+        <epsilon-runtime-version>2.8.0.20250818_020714_e9350189_feature_JNG_6322_Minimiize_Karaf_Size</epsilon-runtime-version>
   		<judo-misc-p2-version>1.0.1.20250605_190949_d6dc885f_develop</judo-misc-p2-version>
         <flutter-maven-plugin-version>1.0.2.20250605_191651_473ae007_develop</flutter-maven-plugin-version>
         <judo-dao-api-version>1.0.4.20250605_192947_c2e81b28_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20250605_191812_7164733f_develop</judo-dispatcher-api-version>
         <judo-documentation-version>1.0.0.20250815_043246_1a85b9d8_develop</judo-documentation-version>
-        <judo-eclipse-development-version>1.0.0.20250806_052303_5a1b8757_develop</judo-eclipse-development-version>
-        <judo-epp-architect-version>1.0.0.20250806_045410_1271db51_develop</judo-epp-architect-version>
+        <judo-eclipse-development-version>1.0.0.20250818_131443_1334b724_feature_JNG_6322_Minimiize_Karaf_Size</judo-eclipse-development-version>
+        <judo-epp-architect-version>1.0.0.20250818_021459_a4e83089_feature_JNG_6322_Minimiize_Karaf_Size</judo-epp-architect-version>
         <judo-epp-common-version>4.35.0.20250605_190936_39ca7ff3_develop</judo-epp-common-version>
-        <judo-epp-designer-version>1.0.0.20250806_052048_1e18a96a_develop</judo-epp-designer-version>
-        <judo-esm-fullstack-project-template-version>1.0.0.20250806_053332_fbdf1234_develop</judo-esm-fullstack-project-template-version>
+        <judo-epp-designer-version>1.0.0.20250818_105613_7125d5e9_feature_JNG_6322_Minimiize_Karaf_Size</judo-epp-designer-version>
+        <judo-esm-fullstack-project-template-version>1.0.0.20250818_131649_af148830_feature_JNG_6322_Minimiize_Karaf_Size</judo-esm-fullstack-project-template-version>
         <judo-genmodel-generator-version>1.1.2.20250606_070133_196de678_develop</judo-genmodel-generator-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20250806_051701_928b7588_develop</judo-jcl-ide-eclipse-version>
-        <judo-jql-ide-eclipse-version>1.1.0.20250806_050848_39e38644_develop</judo-jql-ide-eclipse-version>
-        <judo-maven-plugin-version>1.0.1.20250806_044158_0d71eea8_develop</judo-maven-plugin-version>
-        <judo-meta-asm-version>1.1.4.20250806_044949_bd906b82_develop</judo-meta-asm-version>
-        <judo-meta-esm-version>1.2.0.20250806_044312_84f2c9f4_develop</judo-meta-esm-version>
-        <judo-meta-expression-version>1.0.5.20250806_045448_5bfd94d3_develop</judo-meta-expression-version>
-        <judo-meta-jcl-version>1.0.2.20250806_044051_cd80f215_develop</judo-meta-jcl-version>
-        <judo-meta-jql-version>1.0.4.20250806_043432_1336d9be_develop</judo-meta-jql-version>
-        <judo-meta-jsl-version>1.0.3.20250806_072406_024a66f5_develop</judo-meta-jsl-version>
-        <judo-meta-keycloak-version>1.0.1.20250806_044625_0ea79dcf_develop</judo-meta-keycloak-version>
-        <judo-meta-liquibase-version>1.0.2.20250806_045056_538d0ee4_develop</judo-meta-liquibase-version>
-        <judo-meta-measure-version>1.0.2.20250806_044838_67c9254b_develop</judo-meta-measure-version>
-        <judo-meta-openapi-version>1.0.1.20250806_045224_349662a9_develop</judo-meta-openapi-version>
-        <judo-meta-psm-version>1.3.0.20250806_044805_33ba0f00_develop</judo-meta-psm-version>
-        <judo-meta-query-version>1.0.3.20250806_044536_34f491c0_develop</judo-meta-query-version>
-        <judo-meta-rdbms-version>1.0.2.20250806_044211_95f35559_develop</judo-meta-rdbms-version>
-        <judo-meta-script-version>1.0.2.20250806_050919_b66f26bb_develop</judo-meta-script-version>
-        <judo-meta-ui-version>1.1.0.20250806_044203_afba65d4_develop</judo-meta-ui-version>
-        <judo-operation-utils-version>1.1.3.20250806_045752_96b85d61_develop</judo-operation-utils-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20250818_024822_6822c651_feature_JNG_6322_Minimiize_Karaf_Size</judo-jcl-ide-eclipse-version>
+        <judo-jql-ide-eclipse-version>1.1.0.20250818_023430_caa1e396_feature_JNG_6322_Minimiize_Karaf_Size</judo-jql-ide-eclipse-version>
+        <judo-maven-plugin-version>1.0.1.20250818_021959_869cf55c_feature_JNG_6322_Minimiize_Karaf_Size</judo-maven-plugin-version>
+        <judo-meta-asm-version>1.1.4.20250818_021505_e5c6a473_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-asm-version>
+        <judo-meta-esm-version>1.2.0.20250818_022126_b47cc50c_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-esm-version>
+        <judo-meta-expression-version>1.0.5.20250818_022353_405ea881_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-expression-version>
+        <judo-meta-jcl-version>1.0.2.20250818_014402_d6deae9b_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-jcl-version>
+        <judo-meta-jql-version>1.0.4.20250818_013958_8d9d8c51_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-jql-version>
+        <judo-meta-jsl-version>1.0.3.20250818_013955_f4594b01_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-jsl-version>
+        <judo-meta-keycloak-version>1.0.1.20250818_021512_5d57740f_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-keycloak-version>
+        <judo-meta-liquibase-version>1.0.2.20250818_022014_9f60637a_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-liquibase-version>
+        <judo-meta-measure-version>1.0.2.20250818_021501_323ca3da_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-measure-version>
+        <judo-meta-psm-version>1.3.0.20250818_022014_86b433d3_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-psm-version>
+        <judo-meta-query-version>1.0.3.20250818_021522_6ca2dea0_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-query-version>
+        <judo-meta-rdbms-version>1.0.2.20250818_021532_c84bd6b6_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-rdbms-version>
+        <judo-meta-script-version>1.0.2.20250818_024119_f94a1d56_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-script-version>
+        <judo-meta-ui-version>1.1.0.20250818_040604_4268596e_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-ui-version>
+        <judo-operation-utils-version>1.1.3.20250818_022054_7afb111c_feature_JNG_6322_Minimiize_Karaf_Size</judo-operation-utils-version>
         <judo-platform-version>2.0.1.20250806_053339_4e60a7c8_develop</judo-platform-version>
-        <judo-rdbms-schema-version>1.0.0.20250806_051520_8171c3b4_develop</judo-rdbms-schema-version>
-        <judo-script-codegen-version>1.1.0.20250806_051947_f67c21ad_develop</judo-script-codegen-version>
-        <judo-sdk-common-version>1.0.4.20250806_045652_1365024a_develop</judo-sdk-common-version>
-        <judo-tatami-client-version>1.1.0.20250806_045532_d79285cf_develop</judo-tatami-client-version>
-        <judo-tatami-core-version>1.1.4.20250806_043844_584368a7_develop</judo-tatami-core-version>
-        <judo-tatami-p2-version>1.0.0.20250806_050706_2a6c2b86_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20250806_060038_e75737ee_develop</judo-tatami-tests-version>
-        <judo-tatami-version>1.1.0.20250806_052258_b993afe4_develop</judo-tatami-version>
-        <judo-tatami-jsl-version>1.1.4.20250815_042235_bcc3cc6d_develop</judo-tatami-jsl-version>
+        <judo-rdbms-schema-version>1.0.0.20250818_024655_d8291537_feature_JNG_6322_Minimiize_Karaf_Size</judo-rdbms-schema-version>
+        <judo-script-codegen-version>1.1.0.20250818_024858_0f1fcdce_feature_JNG_6322_Minimiize_Karaf_Size</judo-script-codegen-version>
+        <judo-sdk-common-version>1.0.4.20250818_022210_a7e5c4ef_feature_JNG_6322_Minimiize_Karaf_Size</judo-sdk-common-version>
+        <judo-tatami-client-version>1.1.0.20250818_040954_50504f0a_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-client-version>
+        <judo-tatami-core-version>1.1.4.20250818_010038_2c4e76da_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-core-version>
+        <judo-tatami-p2-version>1.0.0.20250818_105512_0c8c9226_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-p2-version>
+        <judo-tatami-tests-version>1.0.0.20250818_141227_e2f9ec4d_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-tests-version>
+        <judo-tatami-version>1.1.0.20250818_105515_887987ff_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-version>
+        <judo-tatami-jsl-version>1.1.4.20250818_130818_7e4b5e07_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-jsl-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20250605_193111_b7bd7398_develop</mapper-version>
         <openapi-generator-cxf-jaxrs-client-osgi-ds-version>1.0.2.20250605_192520_5c14b62f_develop</openapi-generator-cxf-jaxrs-client-osgi-ds-version>
         <osgi-asciidoc-converter-version>1.1.0.20250605_192714_7b62a1f5_develop</osgi-asciidoc-converter-version>
         <osgi-configuration-mapper-version>1.0.1.20250605_191542_3606852b_develop</osgi-configuration-mapper-version>
-        <osgi-email-version>1.0.1.20250806_043156_e9475cd0_develop</osgi-email-version>
+        <osgi-email-version>1.0.1.20250818_013741_8bd58fd2_feature_JNG_6322_Minimiize_Karaf_Size</osgi-email-version>
         <osgi-encryption-version>1.2.0_develop-75</osgi-encryption-version>
-        <osgi-filestore-version>1.3.1.20250806_043424_9e408997_develop</osgi-filestore-version>
+        <osgi-filestore-version>1.3.1.20250818_013954_83426d9a_feature_JNG_6322_Minimiize_Karaf_Size</osgi-filestore-version>
         <osgi-i18n-version>1.1.0.20250606_064429_c67d97cd_develop</osgi-i18n-version>
         <osgi-liquibase-version>1.3.0.20250605_191732_41f97d3f_develop</osgi-liquibase-version>
-        <osgi-utils-version>1.1.1.20250806_043152_8f695d2d_develop</osgi-utils-version>
+        <osgi-utils-version>1.1.1.20250818_013742_61ce62eb_feature_JNG_6322_Minimiize_Karaf_Size</osgi-utils-version>
         <osgi-validator-version>1.0.1</osgi-validator-version>
         <swagger-p2-version>1.0.4.20250605_191012_73a57ed2_develop</swagger-p2-version>
         <solr-osgi-version>1.0.2</solr-osgi-version>
-        <judo-jsl-vscode-version>1.0.4.20250806_080408_e5e0f569_develop</judo-jsl-vscode-version>
-        <judo-runtime-core-version>1.0.6.20250814_191741_81631608_develop</judo-runtime-core-version>
-        <judo-runtime-core-esm-itest-version>1.0.0.20250815_042246_9d18fff7_develop</judo-runtime-core-esm-itest-version>
-        <judo-runtime-core-jsl-version>1.0.3.20250815_043204_e25ffacc_develop</judo-runtime-core-jsl-version>
-        <judo-meta-expression-esm-version>1.0.2.20250806_050253_7e62e646_develop</judo-meta-expression-esm-version>
-        <judo-meta-expression-asm-version>1.0.5.20250806_050224_cbba7790_develop</judo-meta-expression-asm-version>
-        <judo-meta-expression-psm-version>1.0.5.20250806_050607_4186432a_develop</judo-meta-expression-psm-version>
-        <java-embedded-compiler-version>1.1.0.20250806_043200_64da1cea_develop</java-embedded-compiler-version>
-        <judo-tatami-base-version>1.1.6.20250806_050944_f1d424ef_develop</judo-tatami-base-version>
-        <judo-jsl-springboot-archetype-version>1.0.6.20250815_043431_a21b5b51_develop</judo-jsl-springboot-archetype-version>
-        <judo-jsl-springboot-parent-version>1.0.5.20250815_043332_14657685_develop</judo-jsl-springboot-parent-version>
+        <judo-jsl-vscode-version>1.0.4.20250818_014716_03c90488_feature_JNG_6322_Minimiize_Karaf_Size</judo-jsl-vscode-version>
+        <judo-runtime-core-version>1.0.6.20250818_024652_34874920_feature_JNG_6322_Minimiize_Karaf_Size</judo-runtime-core-version>
+        <judo-runtime-core-esm-itest-version>1.0.0.20250818_131434_f103d332_feature_JNG_6322_Minimiize_Karaf_Size</judo-runtime-core-esm-itest-version>
+        <judo-runtime-core-jsl-version>1.0.3.20250818_141203_8153546d_feature_JNG_6322_Minimiize_Karaf_Size</judo-runtime-core-jsl-version>
+        <judo-meta-expression-esm-version>1.0.2.20250818_022920_1a048ff1_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-expression-esm-version>
+        <judo-meta-expression-asm-version>1.0.5.20250818_023709_f00f1694_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-expression-asm-version>
+        <judo-meta-expression-psm-version>1.0.5.20250818_023716_e127c4d8_feature_JNG_6322_Minimiize_Karaf_Size</judo-meta-expression-psm-version>
+        <java-embedded-compiler-version>1.1.0.20250818_013736_a1c33bac_feature_JNG_6322_Minimiize_Karaf_Size</java-embedded-compiler-version>
+        <judo-tatami-base-version>1.1.6.20250818_024115_5a7ed7ae_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-base-version>
+        <judo-jsl-springboot-archetype-version>1.0.6.20250818_142331_3c342f22_feature_JNG_6322_Minimiize_Karaf_Size</judo-jsl-springboot-archetype-version>
+        <judo-jsl-springboot-parent-version>1.0.5.20250818_141203_42c33a09_feature_JNG_6322_Minimiize_Karaf_Size</judo-jsl-springboot-parent-version>
         <judo-generator-commons-version>1.0.0.20250605_191430_179b355a_develop</judo-generator-commons-version>
-        <judo-psm-generator-sdk-core-version>1.0.0.20250806_045945_a0c5ba2f_develop</judo-psm-generator-sdk-core-version>
-        <judo-jsl-springboot-starter-version>1.0.4.20250815_042236_ffa1f4ce_develop</judo-jsl-springboot-starter-version>
+        <judo-psm-generator-sdk-core-version>1.0.0.20250818_022801_22fda07a_feature_JNG_6322_Minimiize_Karaf_Size</judo-psm-generator-sdk-core-version>
+        <judo-jsl-springboot-starter-version>1.0.4.20250818_105525_101694e1_feature_JNG_6322_Minimiize_Karaf_Size</judo-jsl-springboot-starter-version>
         <judo-requirement-report-version>1.0.0.20250605_193213_3357b7aa_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
-        <judo-ui-typescript-rest-template-version>1.0.0.20250806_045445_f4f95884_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20250806_045913_02685d0a_develop</judo-ui-react-template-version>
-        <judo-spring-maven-plugin-version>1.0.0.20250815_042943_c70213ca_develop</judo-spring-maven-plugin-version>
+        <judo-ui-typescript-rest-template-version>1.0.0.20250818_105507_69895fbf_feature_JNG_6322_Minimiize_Karaf_Size</judo-ui-typescript-rest-template-version>
+        <judo-ui-react-template-version>1.0.0.20250818_132006_31d011bb_feature_JNG_6322_Minimiize_Karaf_Size</judo-ui-react-template-version>
+        <judo-spring-maven-plugin-version>1.0.0.20250818_141221_68c7c35d_feature_JNG_6322_Minimiize_Karaf_Size</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20250605_192001_bacfd17a_develop</judo-jsl-tmbundle-version>
-        <judo-psm-generator-report-version>1.0.0.20250806_050713_5b8a4a07_develop</judo-psm-generator-report-version>
+        <judo-psm-generator-report-version>1.0.0.20250818_023409_02075bd0_feature_JNG_6322_Minimiize_Karaf_Size</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20250605_192037_ea4d463c_develop</judo-version-updater-maven-plugin-version>
-        <judo-psm-generator-jaxrs-version>1.0.0.20250806_045953_7c68b114_develop</judo-psm-generator-jaxrs-version>
-        <judo-ui-e2e-template-version>1.0.0.20250806_050925_554f38c4_develop</judo-ui-e2e-template-version>
-        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20250815_042938_7d2e4d61_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-psm-generator-jaxrs-version>1.0.0.20250818_022645_4f78c9af_feature_JNG_6322_Minimiize_Karaf_Size</judo-psm-generator-jaxrs-version>
+        <judo-ui-e2e-template-version>1.0.0.20250818_132827_0abc61af_feature_JNG_6322_Minimiize_Karaf_Size</judo-ui-e2e-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20250818_141223_c1a8287e_feature_JNG_6322_Minimiize_Karaf_Size</judo-jsl-fullstack-karaf-project-template-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
