@@ -75,6 +75,7 @@
         <judo-sdk-common-version>1.0.4.20250818_022210_a7e5c4ef_feature_JNG_6322_Minimiize_Karaf_Size</judo-sdk-common-version>
         <judo-tatami-client-version>1.1.0.20250818_040954_50504f0a_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-client-version>
         <judo-tatami-core-version>1.1.4.20250818_010038_2c4e76da_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-core-version>
+        <judo-tatami-util-version>1.0.0.20250818_020952_1d35adee_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-util-version>
         <judo-tatami-p2-version>1.0.0.20250818_105512_0c8c9226_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-p2-version>
         <judo-tatami-tests-version>1.0.0.20250818_141227_e2f9ec4d_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20250818_105515_887987ff_feature_JNG_6322_Minimiize_Karaf_Size</judo-tatami-version>
