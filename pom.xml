@@ -120,6 +120,7 @@
         <judo-psm-generator-jaxrs-version>1.0.0.20251205_155139_d0a6ed51_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20251210_042330_d3bc39f7_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20251205_162231_c332cfb1_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-zeta-version>1.0.0.20251207_081454_0779b890_develop</judo-zeta-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
