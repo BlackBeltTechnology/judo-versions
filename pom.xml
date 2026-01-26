@@ -120,8 +120,8 @@
         <judo-psm-generator-jaxrs-version>1.0.0.20251205_155139_d0a6ed51_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20260110_042503_000424b3_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20251205_162231_c332cfb1_develop</judo-jsl-fullstack-karaf-project-template-version>
-        <judo-cli-api-version>1.0.0-SNAPSHOT</judo-cli-api-version>
-        <judo-model-cli-version>1.1.0-SNAPSHOT</judo-model-cli-version>
+        <judo-cli-api-version>1.0.0.20260116_071852_8ad2bb90_develop</judo-cli-api-version>
+        <judo-model-cli-version>1.1.0.20260126_071613_e7eac4ad_develop</judo-model-cli-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
