@@ -122,6 +122,7 @@
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20260304_044939_62e2304d_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260202_084947_12a6b76e_develop</judo-cli-api-version>
         <judo-model-cli-version>1.1.0.20260305_160310_2b324dfc_develop</judo-model-cli-version>
+        <judo-zeta-version>1.0.0.20251207_081454_0779b890_develop</judo-zeta-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
