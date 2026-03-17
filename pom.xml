@@ -80,6 +80,7 @@
         <judo-tatami-tests-version>1.0.0.20260304_045201_55703bbf_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20260224_050033_1f79d3c3_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20260304_044356_129135ba_develop</judo-tatami-jsl-version>
+        <judo-tatami-pipeline-version>1.1.0-SNAPSHOT</judo-tatami-pipeline-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20250605_193111_b7bd7398_develop</mapper-version>
