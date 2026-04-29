@@ -121,7 +121,7 @@
         <judo-ui-e2e-template-version>1.0.0.20260320_045153_10a9f2ef_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20260320_044628_ae0d81e7_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260311_102700_de7f8e2a_develop</judo-cli-api-version>
-        <judo-model-cli-version>1.1.0.20260317_050508_b59622bf_develop</judo-model-cli-version>
+        <judo-model-cli-version>1.1.0.20260428_135011_1db0aaa0_develop</judo-model-cli-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
