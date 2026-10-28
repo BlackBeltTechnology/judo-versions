@@ -80,6 +80,7 @@
         <judo-tatami-tests-version>1.0.0.20261023_042218_011b7061_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20260511_090024_efcd03f5_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20261019_123146_8047b4fa_develop</judo-tatami-jsl-version>
+        <judo-tatami-pipeline-version>1.1.0-SNAPSHOT</judo-tatami-pipeline-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20260311_104951_75435c87_develop</mapper-version>
@@ -122,6 +123,7 @@
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261019_123559_7c1d3fcc_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260311_102700_de7f8e2a_develop</judo-cli-api-version>
         <judo-model-cli-version>1.1.0.20260512_085126_670ebc47_develop</judo-model-cli-version>
+        <judo-zeta-version>1.0.0.20251207_081454_0779b890_develop</judo-zeta-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
