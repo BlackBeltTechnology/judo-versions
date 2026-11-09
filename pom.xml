@@ -45,14 +45,14 @@
         <judo-dao-api-version>1.0.4.20260311_102800_7e7131d1_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20260311_104219_ef26bd53_develop</judo-dispatcher-api-version>
         <judo-documentation-version>1.0.0.20261109_065829_daa1c892_develop</judo-documentation-version>
-        <judo-eclipse-development-version>1.0.0.20261107_095606_225e4b1d_develop</judo-eclipse-development-version>
+        <judo-eclipse-development-version>1.0.0.20261109_092659_4e21be1c_develop</judo-eclipse-development-version>
         <judo-epp-architect-version>1.0.0.20260312_045504_715ca5f5_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.35.0.20260311_104305_9e9af70d_develop</judo-epp-common-version>
-        <judo-epp-designer-version>1.0.0.20261108_202814_1bec00fa_develop</judo-epp-designer-version>
+        <judo-epp-designer-version>1.0.0.20261109_092721_3615b3d9_develop</judo-epp-designer-version>
         <judo-esm-fullstack-project-template-version>1.0.0.20261107_070118_524bb831_develop</judo-esm-fullstack-project-template-version>
         <judo-genmodel-generator-version>1.1.2.20260312_044532_2c69d4ce_develop</judo-genmodel-generator-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20261107_090041_fce0d744_develop</judo-jcl-ide-eclipse-version>
-        <judo-jql-ide-eclipse-version>1.1.0.20260311_102052_90936558_develop</judo-jql-ide-eclipse-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20261109_092349_84deacf7_develop</judo-jcl-ide-eclipse-version>
+        <judo-jql-ide-eclipse-version>1.1.0.20261109_075406_fe5b6e1d_develop</judo-jql-ide-eclipse-version>
         <judo-maven-plugin-version>1.0.1.20260312_045416_12540e16_develop</judo-maven-plugin-version>
         <judo-meta-asm-version>1.1.4.20261107_063220_c5613bc0_develop</judo-meta-asm-version>
         <judo-meta-esm-version>1.2.0.20261107_063136_8b4bf7f3_develop</judo-meta-esm-version>
@@ -120,7 +120,7 @@
         <judo-version-updater-maven-plugin-version>1.0.0.20260311_102218_9249f043_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20261107_063843_2f64e79f_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20261109_064814_78a756af_develop</judo-ui-e2e-template-version>
-        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261109_065702_1078ef56_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261109_090717_0d107a26_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260311_102700_de7f8e2a_develop</judo-cli-api-version>
         <judo-model-cli-version>1.1.0.20261108_202643_d9769d90_develop</judo-model-cli-version>
         <judo-zeta-version>1.0.0.20261106_234507_b887f52c_develop</judo-zeta-version>
