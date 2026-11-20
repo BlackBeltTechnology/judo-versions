@@ -122,7 +122,7 @@
         <judo-ui-e2e-template-version>1.0.0.20261119_040951_0daca8d8_develop</judo-ui-e2e-template-version>
         <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261109_213043_3148ac9f_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260311_102700_de7f8e2a_develop</judo-cli-api-version>
-        <judo-model-cli-version>1.1.0.20261109_213146_746dc745_develop</judo-model-cli-version>
+        <judo-model-cli-version>1.1.0.20261119_155735_a64aa981_develop</judo-model-cli-version>
         <judo-zeta-version>1.0.0.20261106_234507_b887f52c_develop</judo-zeta-version>
     </properties>
 
