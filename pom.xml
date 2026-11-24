@@ -44,7 +44,7 @@
         <flutter-maven-plugin-version>1.0.2.20260311_103418_bd51a8c1_develop</flutter-maven-plugin-version>
         <judo-dao-api-version>1.0.4.20260311_102800_7e7131d1_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20260311_104219_ef26bd53_develop</judo-dispatcher-api-version>
-        <judo-documentation-version>1.0.0.20261109_213202_db03b1bd_develop</judo-documentation-version>
+        <judo-documentation-version>1.0.0.20261123_174023_6a29278c_develop</judo-documentation-version>
         <judo-eclipse-development-version>1.0.0.20261109_212428_13f6c0e5_develop</judo-eclipse-development-version>
         <judo-epp-architect-version>1.0.0.20260312_045504_715ca5f5_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.35.0.20260311_104305_9e9af70d_develop</judo-epp-common-version>
