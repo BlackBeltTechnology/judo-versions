@@ -120,7 +120,7 @@
         <judo-version-updater-maven-plugin-version>1.0.0.20260311_102218_9249f043_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20261128_041818_c58806b4_develop</judo-psm-generator-jaxrs-version>
         <judo-ui-e2e-template-version>1.0.0.20261203_133636_cdc3d9f8_develop</judo-ui-e2e-template-version>
-        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261203_183037_5520116f_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261203_191842_329780f3_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20260311_102700_de7f8e2a_develop</judo-cli-api-version>
         <judo-model-cli-version>1.1.0.20261128_044044_c000a544_develop</judo-model-cli-version>
         <judo-zeta-version>1.0.0.20261127_083813_19e56314_develop</judo-zeta-version>
