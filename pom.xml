@@ -49,7 +49,7 @@
         <judo-epp-architect-version>1.0.0.20261209_043316_5a0f80db_develop</judo-epp-architect-version>
         <judo-epp-common-version>4.35.0.20261208_191306_443458da_develop</judo-epp-common-version>
         <judo-epp-designer-version>1.0.0.20261216_043053_0294d8f1_develop</judo-epp-designer-version>
-        <judo-esm-fullstack-project-template-version>1.0.0.20261216_043858_3643b300_develop</judo-esm-fullstack-project-template-version>
+        <judo-esm-fullstack-project-template-version>1.0.0.20261217_213220_ba1f89bd_develop</judo-esm-fullstack-project-template-version>
         <judo-genmodel-generator-version>1.1.2.20261209_041835_55e7e0cc_develop</judo-genmodel-generator-version>
         <judo-jcl-ide-eclipse-version>1.1.0.20261216_042838_a769268b_develop</judo-jcl-ide-eclipse-version>
         <judo-jql-ide-eclipse-version>1.1.0.20261216_042146_359643fd_develop</judo-jql-ide-eclipse-version>
@@ -77,10 +77,10 @@
         <judo-tatami-core-version>1.1.4.20261209_042010_e3dfea83_develop</judo-tatami-core-version>
         <judo-tatami-util-version>1.0.0.20261209_042213_2ae309f7_develop</judo-tatami-util-version>
         <judo-tatami-p2-version>1.0.0.20261216_042733_b4816948_develop</judo-tatami-p2-version>
-        <judo-tatami-tests-version>1.0.0.20261216_050651_697a9015_develop</judo-tatami-tests-version>
+        <judo-tatami-tests-version>1.0.0.20261218_042408_9e8bed79_develop</judo-tatami-tests-version>
         <judo-tatami-version>1.1.0.20261216_043109_b1d2bb68_develop</judo-tatami-version>
         <judo-tatami-jsl-version>1.1.4.20261216_043138_7d49746f_develop</judo-tatami-jsl-version>
-        <judo-tatami-pipeline-version>1.1.0.20261216_044516_36c7da5a_develop</judo-tatami-pipeline-version>
+        <judo-tatami-pipeline-version>1.1.0.20261218_041708_ba6128f8_develop</judo-tatami-pipeline-version>
         <jxls-karaf-feature-version>1.0.0</jxls-karaf-feature-version>
         <karaf-jasypt-support-version>3.1.8.develop_4</karaf-jasypt-support-version>
         <mapper-version>1.0.4.20261208_192443_8aafd4ff_develop</mapper-version>
@@ -113,14 +113,14 @@
         <judo-requirement-report-version>1.0.0.20261208_194900_968ae73e_develop</judo-requirement-report-version>
         <judo-ui-flutter-template-version>1.0.0.20230511_144658_de424a75_develop</judo-ui-flutter-template-version>
         <judo-ui-typescript-rest-template-version>1.0.0.20261209_043842_7570c09a_develop</judo-ui-typescript-rest-template-version>
-        <judo-ui-react-template-version>1.0.0.20261209_044409_b5068e66_develop</judo-ui-react-template-version>
+        <judo-ui-react-template-version>1.0.0.20261217_213159_de0c6863_develop</judo-ui-react-template-version>
         <judo-spring-maven-plugin-version>1.0.0.20261216_043745_5db52db9_develop</judo-spring-maven-plugin-version>
         <judo-jsl-tmbundle-version>1.0.0.20261208_191835_14504819_develop</judo-jsl-tmbundle-version>
         <judo-psm-generator-report-version>1.0.0.20261209_044709_61320346_develop</judo-psm-generator-report-version>
         <judo-version-updater-maven-plugin-version>1.0.0.20261208_194612_b6e309a3_develop</judo-version-updater-maven-plugin-version>
         <judo-psm-generator-jaxrs-version>1.0.0.20261209_044106_9fd99dbf_develop</judo-psm-generator-jaxrs-version>
-        <judo-ui-e2e-template-version>1.0.0.20261209_044922_a79131af_develop</judo-ui-e2e-template-version>
-        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261216_043712_13aa43b4_develop</judo-jsl-fullstack-karaf-project-template-version>
+        <judo-ui-e2e-template-version>1.0.0.20261218_041711_0436f441_develop</judo-ui-e2e-template-version>
+        <judo-jsl-fullstack-karaf-project-template-version>1.0.0.20261217_213228_9b088ba2_develop</judo-jsl-fullstack-karaf-project-template-version>
         <judo-cli-api-version>1.0.0.20261208_192949_4efec43d_develop</judo-cli-api-version>
         <judo-model-cli-version>1.1.0.20261216_043840_c3c97f38_develop</judo-model-cli-version>
         <judo-zeta-version>1.0.0.20261209_042029_a5de5708_develop</judo-zeta-version>
