@@ -28,14 +28,3 @@ filtered file as `classifier=versions`, `type=properties`, and the
 matching property to `pom.xml` does not fail the build — the literal `${...}`
 text is copied through and ships in the published manifest, silently breaking
 every consumer that resolves that key.
-
-**Known defect in the tracked file.** The line
-
-```
-<udo-cli-api-version=${judo-cli-api-version}
-```
-
-carries a mangled key name (leading `j` replaced by `<`). The value side still
-resolves, so the published manifest exposes `judo-cli-api-version` under the
-wrong key. Left as-is here: this record is documentation-only and must not
-change build behaviour.
