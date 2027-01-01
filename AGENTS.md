@@ -144,3 +144,20 @@ Version numbers in this module are propagated by tooling (`judoctl` version
 fetch/propagate, `judo-version-updater-maven-plugin`). Hand-editing a
 `*-version` property here changes what every consuming project resolves — treat
 it as a release action, not an edit.
+
+<!-- dox-check -->
+## Pull request check for `AGENTS.md` rows
+
+Which files need a row: files in a directory that has an `AGENTS.md`. Files in the repository root need none, and files
+in an existing directory without an `AGENTS.md` need none until it gets one; never add them to this file. A new source
+directory gets its own `AGENTS.md`. Without the `kb_*` tools, search with `rg` and read the files directly.
+
+`.github/workflows/dox.yml` reports on a pull request: a changed file whose row was not updated, a deleted file that still
+has a row, and in `src/` also a new file without a row, a new directory without an `AGENTS.md`, and a new row that
+names a missing file. It does not ask for changes to `pom.xml` rows. With `--mode warn` in the workflow it only reports, with `--mode fail` it fails the pull request.
+Run it before you push: `python3 .github/scripts/check-dox.py --base origin/develop` (`origin/master` in a repository
+without `develop`).
+
+Rows still right after the change? End a commit message with an empty line and then this line:
+`Dox-Unchanged: <reason>`
+It counts for every unchanged row of the pull request, so read them all first.
